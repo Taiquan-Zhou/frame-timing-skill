@@ -8,7 +8,7 @@
 
 [Download for Windows](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest/download/FrameTimingSkill-Windows-x64.zip) · [Quick Start](#quick-start) · [Agent Skill](SKILL.md) · [中文](README.md)
 
-[![Latest Release](https://img.shields.io/github/v/release/Taiquan-Zhou/frame-timing-skill?label=Release)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest) [![CI](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml) [![Download Windows desktop app](https://img.shields.io/badge/Windows-Download-2563eb?logo=windows)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest/download/FrameTimingSkill-Windows-x64.zip)
+[![Latest Release](https://img.shields.io/github/v/release/Taiquan-Zhou/frame-timing-skill?label=Release)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest) [![CI](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml) [![Download Windows desktop app](https://img.shields.io/badge/Windows-Download-2563eb?logo=windows)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest/download/FrameTimingSkill-Windows-x64.zip) [![Try Frame Timing for 3D Reconstruction on Socialistic](https://socialistic.ai/api/embed/frame-timing-skill-4c2187?lang=en)](https://socialistic.ai/en/skill/frame-timing-skill-4c2187?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=badge)
 
 </div>
 
@@ -43,6 +43,8 @@ Analyze multiple items, isolate failures, and persist progress. Resume explicitl
 </p>
 
 ## Quick Start
+
+To test the `analyze -> plan -> validate -> apply -> verify` workflow and inspect the human-review checklist in the browser before installing locally, you can [run Frame Timing Skill online](https://socialistic.ai/en/skill/frame-timing-skill-4c2187?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=hyperlink).
 
 ### Windows Desktop App
 
