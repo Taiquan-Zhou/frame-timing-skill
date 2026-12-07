@@ -8,7 +8,7 @@
 
 [Windows 下载](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest/download/FrameTimingSkill-Windows-x64.zip) · [快速开始](#快速开始) · [Agent Skill](SKILL.md) · [English](README.en.md)
 
-[![Latest Release](https://img.shields.io/github/v/release/Taiquan-Zhou/frame-timing-skill?label=Release)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest) [![CI](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml) [![下载 Windows 桌面版](https://img.shields.io/badge/Windows-下载桌面版-2563eb?logo=windows)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest/download/FrameTimingSkill-Windows-x64.zip)
+[![Latest Release](https://img.shields.io/github/v/release/Taiquan-Zhou/frame-timing-skill?label=Release)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest) [![CI](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiquan-Zhou/frame-timing-skill/actions/workflows/ci.yml) [![下载 Windows 桌面版](https://img.shields.io/badge/Windows-下载桌面版-2563eb?logo=windows)](https://github.com/Taiquan-Zhou/frame-timing-skill/releases/latest/download/FrameTimingSkill-Windows-x64.zip) [![在 Socialistic 在线试用 Frame Timing Skill](https://socialistic.ai/api/embed/frame-timing-skill-4c2187?lang=zh)](https://socialistic.ai/zh/skill/frame-timing-skill-4c2187?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=badge)
 
 </div>
 
@@ -43,6 +43,8 @@
 </p>
 
 ## 快速开始
+
+如果想先在浏览器里试跑 `analyze -> plan -> validate -> apply -> verify` 流程、查看人工复核清单和导出结果，可以直接[在线运行 Frame Timing Skill](https://socialistic.ai/zh/skill/frame-timing-skill-4c2187?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=hyperlink)，不需要先配置本地环境。
 
 ### Windows 桌面版
 
